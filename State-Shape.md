@@ -6,14 +6,12 @@
       32: {
         id: 32,
         username: "test_user"
-      }
-    }
-    users: {
+      },
       35: {
         id: 35,
         username: "guest"
       }
-    }
+    },    
     projects: {
       21: {
         id:21
@@ -24,9 +22,7 @@
         funding_duration: 61,
         funding_goal: 999999,
         project_details: "when things were not about batman"
-      }
-    }
-    projects: {
+      },
       24: {
         id:24
         category: "Dance",
@@ -36,6 +32,26 @@
         funding_duration: 10,
         funding_goal: 20000,
         project_details: "channing tatum's got nothing on these dancers"
+      }
+    },
+    rewards: {
+      1: {
+        id: 1,
+        project_id: 21,
+        title: "the best",
+        pledge_amount: 5,
+        description: "pledge 5 for a copy of the comic",
+        estimated_delivery: "11/2/19",
+        Maximum_num_available: 900    
+      },
+      2: {
+        id: 2,
+        project_id: 24,
+        title: "ticket to show",
+        pledge_amount: 5,
+        description: "pledge 5 for ticket to the show,
+        estimated_delivery: "8/7/19",
+        Maximum_num_available: 200 
       }
     }
   },
