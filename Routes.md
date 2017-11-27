@@ -1,4 +1,5 @@
 ## Frontend Routes
+* `/index`
 * `/login`
 * `/signup`
 
